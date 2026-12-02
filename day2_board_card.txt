@@ -1,0 +1,19 @@
+COMMAND: Get-CimInstance Win32_BaseBoard
+
+
+Manufacturer : ASUSTeK COMPUTER INC.
+Model        :
+Name         : Base Board
+SerialNumber : N415NRCX00853EMB
+SKU          :
+Product      : FX506LH
+
+
+COMMAND: Get-CimInstance Win32_BIOS
+
+
+SMBIOSBIOSVersion : FX506LH.310
+Manufacturer      : American Megatrends Inc.
+Name              : FX506LH.310
+SerialNumber      : N4NRCX04729715E
+Version           : _ASUS_ - 1072009
