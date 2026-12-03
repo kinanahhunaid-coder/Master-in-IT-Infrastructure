@@ -1,0 +1,15 @@
+ FriendlyName
+ ------------        
+ WD Blue SN5000 500GB
+
+ MediaType 
+ ------------
+ SSD 
+
+ HealthStatus
+ ------------- 
+ Healthy
+
+ Size
+ -----
+ 465.76   
