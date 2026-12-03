@@ -1,0 +1,11 @@
+RAM PRESSURE PROOF
+Date: 2026-12-03 15:12
+Computer: KINANAH
+
+IDLE READING
+Total RAM: 8029 MB | Avg available: 1487 MB | Memory in use: 81.5 % | Avg Pages/sec: 0.7
+
+HIGH-USAGE READING (target: above 80%)
+Total RAM: 8029 MB | Avg available: 1523 MB | Memory in use: 81 % | Avg Pages/sec: 121
+
+Target of 80%+ reached: yes
