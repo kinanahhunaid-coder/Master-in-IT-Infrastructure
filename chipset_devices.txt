@@ -1,0 +1,27 @@
+1. Intel(R) USB 3.1 eXtensible Host Controller
+   Bus served: USB 3.x
+   Role: Hosts USB ports and connected USB peripherals.
+
+2. Intel(R) 400 Series Chipset Family SATA AHCI Controller
+   Bus served: SATA
+   Role: Provides the SATA storage interface for SATA drives.
+
+3. Standard NVM Express Controller
+   Bus served: PCI Express (PCIe) / NVMe
+   Role: Connects to the NVMe SSD. The detected system drive is WD Blue SN5000 500GB.
+
+4. Intel(R) SMBus - 06A3
+   Bus served: SMBus (System Management Bus)
+   Role: Low-speed system-management communication with motherboard devices and sensors.
+
+5. Intel(R) LPC Controller (HM470) - 068D
+   Bus served: LPC (Low Pin Count)
+   Role: Low-speed legacy platform interface for supported onboard functions.
+
+6. Intel(R) PCI Express Root Port #14 / #15 and Intel(R) PCIe Controller
+   Bus served: PCI Express (PCIe)
+   Role: Root-port connectivity for PCIe-attached devices and controllers.
+
+7. Realtek PCIe GbE Family Controller
+   Bus served: PCIe (controller connection); Ethernet LAN on the network side
+   Role: Provides wired Gigabit Ethernet networking. This is a PCIe-attached LAN controller.
