@@ -1,0 +1,8 @@
+STORAGE SPEED PROOF
+Date: 2026-12-03 15:03
+Drive tested: C: (WD Blue SN5000 500GB)
+Test: Copy-Item of a 1 GB (1073741824 byte) file, timed with Measure-Command
+Free space before: 132.8 GB | Free space with both files present: 130.8 GB (must be 3 GB or more)
+Seconds taken: 0.802
+MB per second = 1024 / 0.802 = 1276.8 MB/s
+Both test files deleted afterwards: yes
