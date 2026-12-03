@@ -1,0 +1,9 @@
+Get-PhysicalDisk
+
+Number FriendlyName         SerialNumber                             MediaType CanPool OperationalStatus HealthStatus U
+                                                                                                                      s
+                                                                                                                      a
+                                                                                                                      g
+                                                                                                                      e
+------ ------------         ------------                             --------- ------- ----------------- ------------ -
+0      WD Blue SN5000 500GB E823_8FA6_BF53_0001_001B_448B_42B5_6DFA. SSD       False   OK                Healthy      A
