@@ -1,0 +1,20 @@
+Kinanah Kirana Stores
+PC Hardware Passport — Day 3 RAM Report
+
+Computer role: Billing PC
+
+RAM MODULE DETAILS
+- Manufacturer: Micron
+- Installed capacity: 8 GB
+- DDR generation: DDR4
+- Rated speed: 3200 MT/s
+- Configured operating speed: 2933 MT/s
+- Slot label: ChannelA-DIMM0
+- Bank label: BANK 0
+- Voltage: 1.2 V
+
+SLOT USAGE
+- Total RAM slots: 4
+- Slots populated: 1
+- Slots empty: 3
+- Slot usage: 1 of 4
