@@ -1,0 +1,9 @@
+Day 4 GPU Report
+
+Memory: 8192 MB RAM
+VideoMemoryType: 2
+DriverDate: 29-07-2026 05:30:00
+DriverVersion: 32.0.16.1091
+MaxRefreshRate: 144
+MinRefreshRate: 60
+ScreenResolution: 1920*1080(Full HD)
