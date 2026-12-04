@@ -1,0 +1,12 @@
+CPU SUSTAINED SPEED
+Date: 2026-12-04 14:29
+CPU: Intel(R) Core(TM) i5-10300H CPU @ 2.50GHz | Logical cores loaded: 8
+Load: all cores at 100% for 5 minutes, reading every 60 seconds
+Idle (before load): 4261 MHz (170.7 % of base 2496 MHz)
+Minute 0 : 4260 MHz (170.7 % of base)
+Minute 1 : 3700 MHz (148.2 % of base)
+Minute 2 : 3680 MHz (147.4 % of base)
+Minute 3 : 3682 MHz (147.5 % of base)
+Minute 4 : 3717 MHz (148.9 % of base)
+Minute 5 : 3701 MHz (148.3 % of base)
+Load stopped: yes
