@@ -1,0 +1,20 @@
+LAPTOP POWER PROFILE
+Clinic: Dr. Patel's Dental Clinic, Satellite, Ahmedabad (fictional)
+Laptop: ASUS FX506LH (host KINANAH)
+Date: 2026-12-09
+
+CHARGER (values copied from the printed label)
+Input range: 100-240 V AC, 50/60 Hz, 2.0 A
+Output volts: 20.0 V DC
+Output amps: 7.5 A
+Watts = volts x amps = 20.0 x 7.5 = 150.0 W
+Label also prints 150.0 W, which matches the calculation.
+
+BATTERY (from: powercfg /batteryreport /output battery_report.html)
+Design capacity: 47,997 mWh
+Full charge capacity: 33,224 mWh
+Capacity lost: 47,997 - 33,224 = 14,773 mWh
+Wear % = (design - full charge) / design x 100
+       = 14,773 / 47,997 x 100
+       = 30.78 %
+Remaining capacity compared with new: 69.22 %

@@ -1,0 +1,27 @@
+UPS SIZING REPORT
+Fictional Clinic: Dr. Patel's Reception
+
+Purpose
+Estimate a suitable UPS capacity for the reception equipment.
+
+Equipment load
+1. Laptop charger: 150 W
+   Basis: Wattage provided by the user.
+2. Monitor: 30 W
+   Basis: Assumed value because the monitor label wattage was not available.
+3. Wi-Fi router: 12 W
+   Basis: Assumed value because the router adapter rating was not available.
+
+Calculation
+Total estimated load = 150 W + 30 W + 12 W = 192 W
+
+Required VA before headroom = 192 / 0.6 = 320 VA
+Add 25% headroom = 320 x 1.25 = 400 VA
+
+Available UPS sizes: 600 VA, 850 VA, 1000 VA, 1500 VA
+
+Selected UPS size: 600 VA
+Reason: 600 VA is the next available size above the calculated requirement of 400 VA.
+
+Important note
+The monitor (30 W) and Wi-Fi router (12 W) values are assumptions for this coursework estimate, not verified label readings. Replace them with actual label ratings if available before purchasing a UPS. This estimate assumes the laptop is powered through its 150 W charger and does not include additional reception equipment.
