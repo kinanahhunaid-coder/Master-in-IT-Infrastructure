@@ -1,0 +1,12 @@
+PS C:\Users\USer> Get-PnpDevice -Class Camera
+
+Status     Class           FriendlyName                                                                     InstanceId
+------     -----           ------------                                                                     ----------
+OK         Camera          USB2.0 HD UVC WebCam                                                             USB\VID_...
+
+
+PS C:\Users\USer> Get-PnpDevice -Class Camera
+
+Status     Class           FriendlyName                                                                     InstanceId
+------     -----           ------------                                                                     ----------
+Error      Camera          USB2.0 HD UVC WebCam                                                             USB\VID_...

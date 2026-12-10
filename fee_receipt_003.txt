@@ -1,0 +1,7 @@
+SAI COACHING CLASSES
+Vadodara, Gujarat
+FEE RECEIPT 003
+Student: Sample Student 003
+Course: Computer Fundamentals
+Amount: Rs. 1500
+Status: SAMPLE

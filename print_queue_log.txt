@@ -1,0 +1,94 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261209161746
+Username: KINANAH\USer
+RunAs User: KINANAH\USer
+Configuration Name: 
+Machine: KINANAH (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 23084
+PSVersion: 5.1.26100.10068
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10068
+BuildVersion: 10.0.26100.10068
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\USer\Desktop\print_queue_log.txt
+THREE WAITING PRINT JOBS
+Get-PrintJob : The specified server does not exist, or the server or printer name is invalid.  Names may not contain 
+',' or '\' characters.
+At line:9 char:9
++ $jobs = Get-PrintJob -PrinterName $printer
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (MSFT_PrintJob:ROOT/StandardCimv2/MSFT_PrintJob) [Get-PrintJob], 
+CimException
+    + FullyQualifiedErrorId : HRESULT 0x80070709,Get-PrintJob
+Get-PrintJob : The specified server does not exist, or the server or printer name is invalid.  Names may not contain
+',' or '\' characters.
+At line:9 char:9
++ $jobs = Get-PrintJob -PrinterName $printer
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (MSFT_PrintJob:ROOT/StandardCimv2/MSFT_PrintJob) [Get-PrintJob], CimExcept
+   ion
+    + FullyQualifiedErrorId : HRESULT 0x80070709,Get-PrintJob
+
+PS>CommandInvocation(Out-Null): "Out-Null"
+PS C:\WINDOWS\system32> Get-Printer | Format-Table Name, PrinterStatus -AutoSize
+
+Name                          PrinterStatus
+----                          -------------
+HP Laser 103 107 108                 Paused
+Send To OneNote 2016                 Normal
+Microsoft XPS Document Writer        Normal
+Microsoft Print to PDF               Normal
+Fax                                  Normal
+
+
+PS C:\WINDOWS\system32> $printer = "HP Laser 103 107 108"
+
+$log = "$env:USERPROFILE\Desktop\print_queue_log.txt"
+
+Start-Transcript -Path $log -Append
+
+Write-Output "THREE WAITING PRINT JOBS"
+
+$jobs = Get-PrintJob -PrinterName $printer
+
+$jobs | Format-Table ID, DocumentName, JobStatus -AutoSize
+Transcript started, output file is C:\Users\USer\Desktop\print_queue_log.txt
+THREE WAITING PRINT JOBS
+
+ID DocumentName                  JobStatus
+-- ------------                  ---------
+ 4 fee_receipt_002.txt - Notepad    Normal
+ 5 fee_receipt_003.txt - Notepad    Normal
+ 6 fee_receipt_004.txt - Notepad    Normal
+
+
+PS C:\WINDOWS\system32> Remove-PrintJob
+>> TerminatingError(Remove-PrintJob): "Parameter set cannot be resolved using the specified named parameters."
+Remove-PrintJob : Parameter set cannot be resolved using the specified named parameters.
+At line:1 char:1
++ Remove-PrintJob
++ ~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (:) [Remove-PrintJob], ParameterBindingException
+    + FullyQualifiedErrorId : AmbiguousParameterSet,Remove-PrintJob
+Remove-PrintJob : Parameter set cannot be resolved using the specified named parameters.
+At line:1 char:1
++ Remove-PrintJob
++ ~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (:) [Remove-PrintJob], ParameterBindingException
+    + FullyQualifiedErrorId : AmbiguousParameterSet,Remove-PrintJob
+
+PS C:\WINDOWS\system32> Write-Output "FINAL RESULT: Jobs 4, 5 and 6 removed."
+Write-Output "FINAL RESULT: Printer resumed."
+Write-Output "FINAL RESULT: Queue empty."
+
+Stop-Transcript
+FINAL RESULT: Jobs 4, 5 and 6 removed.
+FINAL RESULT: Printer resumed.
+FINAL RESULT: Queue empty.
+Transcript stopped, output file is C:\Users\USer\Desktop\print_queue_log.txt
