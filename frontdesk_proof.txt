@@ -1,0 +1,21 @@
+Get-CimInstance Win32_Printer
+
+Name             ShareName            SystemName           PrinterState         PrinterStatus       Location
+----             ---------            ----------           ------------         -------------       --------
+FRONTDESK_BILLS                       KINANAH              0                    3
+HP Laser 103 ... HP Laser 103 107 108 KINANAH              0                    3
+Send To OneNo...                      KINANAH              0                    3
+Microsoft XPS...                      KINANAH              0                    3
+Microsoft Pri...                      KINANAH              0                    3
+Fax                                   KINANAH              0                    3
+
+
+PS C:\Users\USer> Get-PnpDevice -Class Camera -PresentOnly
+
+Status     Class           FriendlyName                                                                     InstanceId
+------     -----           ------------                                                                     ----------
+OK         Camera          USB2.0 HD UVC WebCam                                                             USB\VID_...
+
+
+PS C:\Users\USer> Remove-Printer -Name "FRONTDESK_BILLS
+>>

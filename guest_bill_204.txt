@@ -1,0 +1,11 @@
+HOTEL SAURASHTRA RESIDENCY
+Guest Bill – Room 204
+Room Charges: ₹1,500 | Food Charges: ₹500 | Total: ₹2,000
+
+Add-Printer -Name "FRONTDESK_BILLS" -DriverName "Microsoft Print To PDF" -PortName "PORTPROMPT:"
+PS C:\Users\USer> Get-Printer -Name "FRONTDESK_BILLS"
+
+Name                           ComputerName    Type         DriverName                PortName        Shared   Publishe
+                                                                                                               d
+----                           ------------    ----         ----------                --------        ------   --------
+FRONTDESK_BILLS                                Local        Microsoft Print To PDF    PORTPROMPT:     False    False
