@@ -1,0 +1,5 @@
+Get-PnpDevice -Class Camera -PresentOnly
+
+Status     Class           FriendlyName                                                                     InstanceId
+------     -----           ------------                                                                     ----------
+OK         Camera          USB2.0 HD UVC WebCam                                                             USB\VID_...
