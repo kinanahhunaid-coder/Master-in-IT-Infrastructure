@@ -1,0 +1,6 @@
+device_name,role,wired_or_wifi,room
+ISP modem/ONT (confirm model),Converts the ISP connection to an Ethernet/network connection,Wired,Room with internet connection (confirm)
+Home router (confirm model),Routes traffic between the home network and the internet,Wired,Room with internet connection (confirm)
+Home router / Wi-Fi access point (if same box),Provides Wi-Fi connectivity to wireless devices,Wi-Fi,Room with router (confirm)
+Windows laptop,Work/study computer,Wi-Fi (or Ethernet if connected by cable),Usual laptop location (confirm)
+Samsung Galaxy A56 5G,Mobile phone connected to the home Wi-Fi network,Wi-Fi,Usual phone location (confirm)
