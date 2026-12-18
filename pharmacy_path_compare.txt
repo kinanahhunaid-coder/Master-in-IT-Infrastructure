@@ -1,0 +1,67 @@
+
+SHREEJI PHARMACY
+NETWORK PATH COMPARISON REPORT
+
+Device: Windows Laptop
+Destination: example.com
+
+========================================
+TEST 1: HOME WI-FI
+========================================
+
+IPv4 Address: 10.236.22.42
+Subnet Mask: 255.255.255.0
+Default Gateway: 10.236.22.104
+
+Command:
+tracert -d example.com
+
+Trace used: IPv6
+
+First Hop:
+2409:40c1:402b:b916::ed
+
+First-hop verification: NOT VERIFIED
+Reason: IPv6 first hop does not match
+the recorded IPv4 default gateway.
+
+========================================
+TEST 2: MOBILE HOTSPOT
+========================================
+
+IPv4 Address: 10.170.13.42
+Subnet Mask: 255.255.255.0
+Default Gateway: 10.170.13.143
+
+Command:
+tracert -4 -d example.com
+
+First Hop:
+10.170.13.143
+
+Destination:
+104.20.23.154
+
+Total Hops: 8
+Trace Status: Complete
+
+First-hop verification: PASS
+
+========================================
+COMPARISON
+========================================
+
+Home Wi-Fi:
+Trace completed using IPv6.
+First-hop verification remains unverified.
+
+Mobile Hotspot:
+Trace completed using IPv4.
+First hop matches the default gateway.
+
+CONCLUSION:
+Both network traces reached example.com.
+The mobile hotspot IPv4 first-hop check
+was successfully verified.
+
+END OF REPORT

@@ -1,0 +1,85 @@
+
+SHREEJI PHARMACY
+HOTSPOT NETWORK FAULT LOG
+
+Laptop: Windows
+Network: Mobile hotspot
+Fault: Mobile data switched OFF
+
+========================================
+TEST 1: PING HOTSPOT GATEWAY
+========================================
+Command:
+ping 192.168.43.1 -n 4
+
+
+Output:
+Ping request could not find host example.com. Please check the name and try again.
+
+========================================
+TEST 2: PING INTERNET DOMAIN
+========================================
+Command:
+ping example.com -n 4
+
+
+Output:
+Ping request could not find host example.com. Please check the name and try again.
+
+========================================
+TEST 3: DNS LOOKUP
+========================================
+Command:
+nslookup example.com
+
+
+Output:
+DNS request timed out.
+    timeout was 2 seconds.
+Server:  UnKnown
+Address:  fec0:0:0:ffff::1
+
+DNS request timed out.
+    timeout was 2 seconds.
+DNS request timed out.
+    timeout was 2 seconds.
+DNS request timed out.
+    timeout was 2 seconds.
+DNS request timed out.
+    timeout was 2 seconds.
+*** Request to UnKnown timed-out
+
+========================================
+MOBILE DATA SWITCHED ON
+========================================
+
+========================================
+TEST 4: PING INTERNET DOMAIN AGAIN
+========================================
+Command:
+ping example.com -n 4
+
+
+Output:
+Pinging example.com [2606:4700:8d75:72db:f2a7:112c:ef6b:ff98] with 32 bytes of data:
+Reply from 2606:4700:8d75:72db:f2a7:112c:ef6b:ff98: time=187ms
+Reply from 2606:4700:8d75:72db:f2a7:112c:ef6b:ff98: time=146ms
+Reply from 2606:4700:8d75:72db:f2a7:112c:ef6b:ff98: time=148ms
+Reply from 2606:4700:8d75:72db:f2a7:112c:ef6b:ff98: time=186ms
+
+Ping statistics for 2606:4700:8d75:72db:f2a7:112c:ef6b:ff98:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 146ms, Maximum = 187ms, Average = 166ms
+
+
+========================================
+TROUBLESHOOTING CONCLUSION
+========================================
+With mobile data switched OFF, the laptop
+could not communicate with the hotspot gateway
+and access the internet.
+
+After switching mobile data ON, internet
+connectivity was restored.
+

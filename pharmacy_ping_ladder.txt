@@ -1,0 +1,103 @@
+
+SHREEJI PHARMACY – BILLING PC
+PING CONNECTIVITY TEST REPORT
+
+Network: Home Wi-Fi
+Operating System: Windows
+
+========================================
+1. LOOPBACK TEST
+========================================
+Command:
+ping 127.0.0.1 -n 4
+
+Output:
+Pinging 127.0.0.1 with 32 bytes of data:
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+
+Ping statistics for 127.0.0.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+========================================
+2. OWN IP ADDRESS TEST
+========================================
+Command:
+ping YOUR_OWN_IP -n 4
+
+Output:
+Pinging 10.236.22.42 with 32 bytes of data:
+Reply from 10.236.22.42: bytes=32 time<1ms TTL=128
+Reply from 10.236.22.42: bytes=32 time<1ms TTL=128
+Reply from 10.236.22.42: bytes=32 time<1ms TTL=128
+Reply from 10.236.22.42: bytes=32 time<1ms TTL=128
+
+Ping statistics for 10.236.22.42:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+========================================
+3. DEFAULT GATEWAY TEST
+========================================
+Command:
+ping YOUR_DEFAULT_GATEWAY -n 4
+
+Output:
+Pinging 10.236.22.104 with 32 bytes of data:
+Reply from 10.236.22.104: bytes=32 time=3ms TTL=64
+Reply from 10.236.22.104: bytes=32 time=42ms TTL=64
+Reply from 10.236.22.104: bytes=32 time=6ms TTL=64
+Request timed out.
+
+Ping statistics for 10.236.22.104:
+    Packets: Sent = 4, Received = 3, Lost = 1 (25% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 3ms, Maximum = 42ms, Average = 17ms
+
+========================================
+4. INTERNET CONNECTIVITY TEST
+========================================
+Command:
+ping example.com -n 4
+
+Output:
+Pinging example.com [2606:4700:8d75:72db:f2ca:112c:ef6b:ff98] with 32 bytes of data:
+Request timed out.
+Reply from 2606:4700:8d75:72db:f2ca:112c:ef6b:ff98: time=142ms
+Request timed out.
+Reply from 2606:4700:8d75:72db:f2ca:112c:ef6b:ff98: time=162ms
+
+Ping statistics for 2606:4700:8d75:72db:f2ca:112c:ef6b:ff98:
+    Packets: Sent = 4, Received = 2, Lost = 2 (50% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 142ms, Maximum = 162ms, Average = 152ms
+
+========================================
+5. UNREACHABLE TEST ADDRESS
+========================================
+Command:
+ping 192.0.2.1 -n 4
+
+Output:
+Pinging 192.0.2.1 with 32 bytes of data:
+Request timed out.
+Request timed out.
+Request timed out.
+Request timed out.
+
+Ping statistics for 192.0.2.1:
+    Packets: Sent = 4, Received = 0, Lost = 4 (100% loss),
+
+Expected:
+This test should normally fail because
+192.0.2.1 belongs to a reserved documentation
+network, not a normal public destination.
+
+========================================
+END OF REPORT
+========================================
