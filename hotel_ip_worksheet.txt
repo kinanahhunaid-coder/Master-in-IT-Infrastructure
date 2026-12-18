@@ -1,0 +1,126 @@
+HOTEL SABARMATI RESIDENCY
+NETWORK IP ADDRESS WORKSHEET
+
+Device: Windows Laptop
+Connection: Samsung A56 Mobile Hotspot
+
+================================
+1. ORIGINAL NETWORK INFORMATION
+================================
+
+Command Used: ipconfig /all
+
+Wireless LAN adapter Wi-Fi:
+
+Description:
+MediaTek Wi-Fi 6 MT7921 Wireless LAN Card
+
+IPv4 Address:
+10.127.31.42
+
+Subnet Mask:
+255.255.255.0
+
+DHCP Enabled:
+Yes
+
+Default Gateway:
+10.127.31.25
+
+DHCP Server:
+10.127.31.25
+
+Lease Obtained:
+16 December 2026, 14:14:12
+
+Lease Expires:
+16 December 2026, 15:28:33
+
+================================
+2. SUBNET CALCULATION
+================================
+
+Step 1: Identify subnet mask
+
+255.255.255.0
+
+Step 2: Convert mask into prefix length
+
+255 = 8 network bits
+255 = 8 network bits
+255 = 8 network bits
+0   = 0 network bits
+
+Total = 8 + 8 + 8 + 0 = 24
+
+Prefix Length = /24
+
+Step 3: Calculate network address
+
+IP Address: 10.127.31.42
+Subnet Mask: 255.255.255.0
+
+Network Address = 10.127.31.0
+
+Step 4: Calculate broadcast address
+
+All host bits are set to 1.
+
+Broadcast Address = 10.127.31.255
+
+Step 5: Calculate total addresses
+
+Formula = 2^(32 - Prefix Length)
+
+= 2^(32 - 24)
+= 2^8
+= 256 total addresses
+
+Step 6: Calculate usable hosts
+
+Formula = Total addresses - 2
+
+= 256 - 2
+= 254 usable hosts
+
+Step 7: Calculate first usable address
+
+Network Address + 1
+
+= 10.127.31.0 + 1
+
+First Usable Address = 10.127.31.1
+
+Step 8: Calculate last usable address
+
+Broadcast Address - 1
+
+= 10.127.31.255 - 1
+
+Last Usable Address = 10.127.31.254
+
+================================
+3. FINAL NETWORK SUMMARY
+================================
+
+Network Address: 10.127.31.0
+Broadcast Address: 10.127.31.255
+Subnet Mask: 255.255.255.0
+Prefix Length: /24
+Total Addresses: 256
+Usable Hosts: 254
+First Usable Address: 10.127.31.1
+Last Usable Address: 10.127.31.254
+
+================================
+4. CONCLUSION
+================================
+
+The laptop has IPv4 address 10.127.31.42
+within the 10.127.31.0/24 network.
+
+The default gateway and DHCP server are
+both 10.127.31.25.
+
+All calculations are based on the actual
+subnet mask reported by ipconfig /all.

@@ -1,0 +1,43 @@
+HOTEL SABARMATI RESIDENCY
+FRONT DESK – ROUTER DEFAULT-SETUP CARD
+
+Network Configuration
+---------------------
+Network Interface: Wi-Fi
+Adapter: MediaTek Wi-Fi 6 MT7921
+IPv4 Address: 10.127.31.42
+Subnet Mask: 255.255.255.0
+
+DHCP Enabled: Yes
+DHCP Server: 10.127.31.25
+
+Default Gateway:
+10.127.31.25
+
+Lease Obtained:
+16 December 2026, 14:14:12
+
+Lease Expires:
+16 December 2026, 15:28:33
+
+Router Login Page
+-----------------
+Gateway URL: http://10.127.31.25
+
+Login Page Status: Not yet verified
+
+Network Observation:
+The laptop is receiving its IPv4 configuration through DHCP.
+The DHCP server and default gateway have the same address.
+
+Verification:
+No router credentials entered.
+No router settings changed.
+
+Evidence:
+router_login_page.png
+
+Note:
+This report uses the currently connected Wi-Fi network.
+The gateway administration page must be checked separately.
+This is a fictional Hotel Sabarmati Residency documentation card.
