@@ -1,0 +1,11 @@
+LAPTOP
+Wi-Fi Name:TOPS_TECH
+IPv4 Address: 192.168.0.111
+Subnet Mask: 255.255.255.0
+Default Gateway: 192.168.0.1
+
+PHONE (Samsung A56 5G)
+Wi-Fi Name:TOPS_TECH
+IP Address: 192.168.0.104
+Subnet Mask / Prefix Length: 255.255.255.0
+Default Gateway: 192.168.0.1

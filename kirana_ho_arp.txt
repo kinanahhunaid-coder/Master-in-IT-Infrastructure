@@ -1,0 +1,31 @@
+PATEL KIRANA MART
+Head Office – ARP Neighbour Table
+
+Command used: arp -a
+Network: Samsung A56 Mobile Hotspot
+
+ARP TABLE:
+
+Interface: 10.127.31.42 --- 0x4
+  Internet Address      Physical Address      Type
+  10.127.31.25          fa-0a-ab-06-11-ac     dynamic
+  10.127.31.255         ff-ff-ff-ff-ff-ff     static
+  224.0.0.22            01-00-5e-00-00-16     static
+  224.0.0.251           01-00-5e-00-00-fb     static
+  224.0.0.252           01-00-5e-00-00-fc     static
+  224.77.77.77          01-00-5e-4d-4d-4d     static
+  239.255.255.250       01-00-5e-7f-ff-fa     static
+  255.255.255.255       ff-ff-ff-ff-ff-ff     static
+
+Interface: 192.168.56.1 --- 0xe
+  Internet Address      Physical Address      Type
+  192.168.56.255        ff-ff-ff-ff-ff-ff     static
+  224.0.0.22            01-00-5e-00-00-16     static
+  224.0.0.251           01-00-5e-00-00-fb     static
+  224.0.0.252           01-00-5e-00-00-fc     static
+  224.77.77.77          01-00-5e-4d-4d-4d     static
+  239.255.255.250       01-00-5e-7f-ff-fa     static
+  255.255.255.255       ff-ff-ff-ff-ff-ff     static
+
+DEFAULT GATEWAY:
+10.127.31.25

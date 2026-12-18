@@ -1,0 +1,15 @@
+PATEL KIRANA MART
+Gateway MAC Address Verification
+
+Gateway IP Address:
+192.168.0.111
+
+Gateway MAC from ARP table:
+10.236.22.104         fa-0a-ab-06-11-ac
+
+MAC address from router sticker:
+98-F8-B3-1C-37-80
+
+Comparison:
+Matching
+
