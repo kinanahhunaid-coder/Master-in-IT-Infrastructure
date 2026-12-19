@@ -1,0 +1,17 @@
+﻿MEHTA & RAO ASSOCIATES
+PC DIAGNOSTIC INDEX
+Generated: 12/19/2026 11:12:24
+
+SECTION 1 - FILE INVENTORY
+
+SECTION 2 - HARDWARE AND EVENT CHECKS
+CPU: CHECK - Evidence: "Evidence not found"
+RAM: CHECK - Evidence: "Evidence not found"
+Storage: CHECK - Evidence: "Evidence not found; Evidence not found"
+Display: CHECK - Evidence: "Evidence not found"
+Events: CHECK - Evidence: "Evidence not found"
+
+PSU voltage: LAB ONLY - multimeter, not tested at home
+
+Note: OK indicates evidence was found and passed the basic check.
+CHECK indicates missing evidence or an item requiring review.
