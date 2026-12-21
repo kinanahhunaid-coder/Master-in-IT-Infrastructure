@@ -1,0 +1,22 @@
+RANGOLI TEXTILES - SERVICE TICKET RT-2026-014
+Terminal   : RT-PC-04 (fictional)
+Date       : 21-12-2026
+
+Reported_Symptom: Billing terminal freezes for a few seconds now and then, and the screen flickers while invoices print.
+
+RAM     : PASS
+  Command : Windows Memory Diagnostic (result read from Event ID 1201); exact command not recorded in the file
+  Evidence: ram_test_result.txt -> "The Windows Memory Diagnostic tested the computer's memory and detected no errors"
+
+STORAGE : PASS
+  Command : chkdsk C:  (read-only mode, no /F, as the file's own warning states)
+  Evidence: disk_check.txt -> "Windows has scanned the file system and found no problems."
+  Note    : The reliability section lists Temperature 44 and Wear 0; its read-error, write-error and power-on-hours fields are blank, so they were not used.
+
+DISPLAY : PASS
+  Command : dxdiag display report (Display Devices section); exact command not recorded in the file
+  Evidence: gpu_health.txt -> "Device Problem Code: No Problem"
+  Note    : This line appears for both display adapters in the file (Intel UHD Graphics and NVIDIA GeForce GTX 1650).
+
+Action: Monitor
+  No hardware fault was found, so no part is repaired or replaced. The tests do not show the intermittent freeze or flicker itself, so log when they happen and re-test if they continue.
