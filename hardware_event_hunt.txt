@@ -1,0 +1,27 @@
+﻿MEHTA & RAO ASSOCIATES
+30-DAY HARDWARE EVENT HUNT
+Generated: 12/19/2026 11:27:53
+
+COMMAND:
+Get-WinEvent -FilterHashtable @{LogName='System';ProviderName='disk','Microsoft-Windows-WHEA-Logger','Microsoft-Windows-Kernel-Power';StartTime=(Get-Date).AddDays(-30)} -ErrorAction SilentlyContinue | Group-Object ProviderName,Id | Select-Object Count,Name
+
+RESULT:
+
+Count Name                               
+----- ----                               
+   63 Microsoft-Windows-Kernel-Power, 105
+  116 Microsoft-Windows-Kernel-Power, 566
+   38 Microsoft-Windows-Kernel-Power, 107
+   38 Microsoft-Windows-Kernel-Power, 42 
+   38 Microsoft-Windows-Kernel-Power, 187
+    3 disk, 153                          
+   20 Microsoft-Windows-Kernel-Power, 521
+   10 Microsoft-Windows-Kernel-Power, 172
+   10 Microsoft-Windows-Kernel-Power, 125
+    8 Microsoft-Windows-Kernel-Power, 577
+    8 Microsoft-Windows-Kernel-Power, 109
+    3 Microsoft-Windows-Kernel-Power, 578
+    2 Microsoft-Windows-Kernel-Power, 41 
+
+
+
