@@ -1,0 +1,14 @@
+SHIFT HANDOVER: B -> C | NightOwl Connect | 21-Dec-2026
+Open tickets (Resolved_At empty): 2
+
+Ticket_ID : NO-104
+Symptom   : Three beeps and no boot
+Priority  : P1
+SLA_Due   : 21-Dec-2026 11:20
+Next diagnostic: Record the exact beep pattern and look it up in post_code_reference.csv (row 11 says no beep codes are documented for the FX506LH, so the pattern goes to ASUS support).
+
+Ticket_ID : NO-105
+Symptom   : Dead USB ports
+Priority  : P3
+SLA_Due   : 21-Dec-2026 18:45
+Next diagnostic: Open BIOS setup (EZ Mode) and read its USB Port panel: if the USB devices are listed there, the ports work and the fault is in Windows; if not, treat it as hardware. Photograph only, change nothing.

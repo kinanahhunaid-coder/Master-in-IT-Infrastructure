@@ -1,0 +1,16 @@
+EVIDENCE FOR TICKET NO-102 | Computer: KINANAH | Recorded: 21-12-2026 14:39:10
+
+COMMAND:
+Get-WinEvent -FilterHashtable @{LogName='System';Id=41,1074,6008;StartTime=(Get-Date).AddDays(-30)} -ErrorAction SilentlyContinue | Group-Object Id | Select-Object Count,Name
+
+RESULT:
+
+Count Name
+----- ----
+   51 1074
+    3 41
+    2 6008
+
+
+
+Planned: 51 / Unexpected: 5
