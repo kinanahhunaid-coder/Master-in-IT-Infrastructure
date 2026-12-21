@@ -1,0 +1,35 @@
+Gyan Setu Classes — BIOS/UEFI Read-Only Snapshot
+================================================
+Computer: Personal Windows PC
+Purpose: Record-only BIOS/UEFI inventory
+Date recorded: [21-12-2026]
+
+
+1. BIOS details (PowerShell)
+----------------------------
+Command:
+Get-CimInstance Win32_BIOS | Format-List Manufacturer,SMBIOSBIOSVersion,ReleaseDate
+
+Command output:
+Manufacturer      : American Megatrends Inc.
+SMBIOSBIOSVersion : FX506LH.310
+ReleaseDate       : 26-11-2021 05:30:00
+
+
+2. Windows System Information (msinfo32)
+----------------------------------------
+Open Start, type msinfo32, and record these exact lines:
+
+BIOS Mode	UEFI
+Secure Boot State	On
+
+3. Firmware setup photos
+------------------------
+Add your own phone photos in the same folder using these exact filenames:
+
+setup_1_main.jpg      Main / information screen
+setup_2_boot.jpg      Boot screen (photograph only; do not change boot order)
+setup_3_hardware.jpg  Hardware / system configuration screen
+
+
+

@@ -1,0 +1,12 @@
+Indicator_Type	Indicator	Meaning	First_Safe_Action	Manual_Page
+DEVICE_MODEL	Maker: ASUS; Model: ASUS TUF Gaming F15 FX506LH	This reference is for the user's exact laptop model.	Use only the FX506LH/FX506LHB manual; do not apply codes from other models.	Model identification — ASUS FX506LH support page
+LED	Power indicator — solid/on	Notebook is turned on.	"If the display is blank, note the indicator state and check the display connection/brightness; do not change firmware settings."	Status indicators section
+LED	Power indicator — slow blinking	Notebook is in Sleep mode.	Press a key or the power button briefly to wake it; do not force power off unless it remains unresponsive.	Status indicators section
+LED	Battery charge indicator — solid white	AC power is connected and battery charge is between 95% and 100%.	No fault action is indicated; continue normal use.	Status indicators section
+LED	Battery charge indicator — solid orange	AC power is connected and the battery is charging below 95%.	Confirm the supplied AC adapter is securely connected.	Status indicators section
+LED	Battery charge indicator — blinking orange	Notebook is running on battery and battery charge is below 10%.	Connect the AC adapter to a suitable power outlet.	Status indicators section
+LED	Battery charge indicator — off	Notebook is running on battery and battery charge is between 10% and 100%.	No fault action is indicated; check Windows battery percentage if needed.	Status indicators section
+LED	Hard disk access indicator — blinking	The storage device is accessing data.	Allow normal disk activity to finish; do not interrupt an update or file operation.	Status indicators section
+LED	Wireless/Bluetooth indicator — lit	Wireless network or Bluetooth is enabled.	No fault action is indicated; check Windows network settings only if connectivity is unavailable.	Status indicators section
+BEEP_CODE	Beep-code patterns	NOT_IN_MANUAL — no beep-code pattern documented in the FX506LH model manual reviewed.	Record the exact sound/pattern and contact ASUS support; do not infer a code from another model.	NOT_IN_MANUAL
+ON_SCREEN_ERROR	POST/BIOS diagnostic error-code list	NOT_IN_MANUAL — no model-specific POST/BIOS error-code table documented in the FX506LH model manual reviewed.	Photograph or transcribe the complete message (hide serial numbers) and consult ASUS support for FX506LH.	NOT_IN_MANUAL
