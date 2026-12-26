@@ -1,0 +1,195 @@
+Question 1: Explain the process of selecting a compatible motherboard, CPU, RAM, and storage
+device for a new office workstation, and justify how you would confirm they will work together.
+
+Answer: For the new office workstation, I would select every processor while taking information about thier ports and compatability.
+
+1. Motherboard: Motherboard is the main circuit board of the computer. I would select a motherboard which includes every socket which is needed in today's world. And check the user mannual for compatability of other components.
+
+2. CPU/Processor: Processors are known as the brain od computer. While selecting a processor, I would select a processor which has same socket as motherboard, multiple cores and threads for multitasking, fast clock speed for quick response and check the power requirements of the processor.
+
+3. RAM/Random Access Memory: RAM is temporary memory that stores data and programs that are currently being used. While selecting a RAM, I would keep in mind the compatibility of motherboard, speed of RAM, maximum storage capacity and most importantly the generation. Because if the motherboard supports DDR4 and if you bought DDR5 then RAM will not be installed on the motherboard itself.
+
+4. Storage Device:  A storage device permanently stores the data, operating system, applications, etc. While selecting the storage device,I would check availability of SATA or M.2 ports, storage capacity, the type of generation and compatability with motherboard.
+
+For conclusion, as you would have noticed that compatability with motherboard of all components are very important and sockets as well, so you can check all these by viewing motherboard or checking the user mannual for compatability and available number of sockets.
+
+
+
+
+
+Question 2: Explain the differences between HDD, SSD, and NVMe storage, and recommend the
+most suitable option for this workload, giving technical reasons for your choice.
+
+Answer: 
+1. HDD: The full form of HDD is Hard Disk Drive, HDD uses physical disk, consumes more power to run, heavy in weight, the storage device is delicate as it has moving parts, speed is slower than an SSD, while running the Hard disk make sound as there are moving mechanical parts but the advantage lies in storage capacity as 1TB, 2TB or 4TB can be bought at lower price per Gigabytes(GB).
+
+2. SATA SSD: The full form of SSD is Solid State Drive, SSD uses flash memory, it faster then HDD in terms of read and write of a file or data, as it does not contain any moving parts the weight decreases, the storage device doesn't make any sound while running. But the cost increases as it advances in technology.
+
+3. NVME SSD: The full form of NVME is Non-Volatile Memory Express, NVME also uses flash memory but it usally designed to handle multiple heavy multitasking, like an employee is running a graphic software and meanwhile running 15 chrome tabs and excel sheets. The price of NVME storage disk is higher than SATA SSD and HDD. The device is connected via PCIe interface located on motherboard. 
+
+If employees mainly run office and productivity applications on their workstations, I would recommend, NVME device with 512GB and HDD device of 2/4TB for backup and archive files. The advantage in using both device are:
+The NVME can help in improving the read and write speed, the booting speed and loading speed and HDD can help in storing data at lower price per GB.
+
+
+
+Question 3: Explain the role of the GPU and the cooling system in maintaining performance and
+stability under this kind of sustained load
+
+
+
+Answer: The full form of GPU is Graphics Processing Unit. It is special processor used to handle graphic related tasks like creating and viewing images, videos, animations and visual effects. The GPU processes visual information and helps to display smoother and faster. 
+
+GPU helps in reducing workload on CPU by taking over all graphic related opertations and let CPU handle other activities like running application and processing instructions.
+
+The difference between integrated GPU and Dedicated GPU is:
+Integrated GPU: GPU is in built on the CPU processor which helps to reduce space on motherboard and let both processors work together. It is usually for nornal office work, browsing, video playback and basic graphic work. 
+
+Dedicated GPU: GPU is an extra chip which is installed on motherboard or some GPU's come with PCIe extention which is available on motherboard. It is uasually for advance graphic designing and video editing. It is also known as VRAM(Video Random Access Memory)
+
+GPU performance under continuous  workload decrease because It heats up very quickly, and by heating it automatically reduces the working speed and its perdormance.
+
+There are 4 cooling systems invented for CPU and GPU:
+1. Cooling fan: It prevents overheating and let's the processors work under normal temperature. It helps in increasing the life span of the processors. It is installed above the processor to keep it cool.
+2. Thermal paste: It helps to keep the processor cool by applying a paste above the processor. Cooling fan and thermal tape are made for the same objective. The paste is like jel.
+3. Thermal tape: It is a tape which is applied above the processor to keep it cool and prevent overheating. Thermal paste and tape are additional solution to cooling they can be applied with the cooling fan.
+4. Liquid cooling: It's objective is to keep the processor cool and they are usaully installed in gaming PC's as they overheat very quickly. The liquid keep flowing between processors and keep everything cool for best performance.
+
+For conclusion, The cooling fans are the solution for overheating but the cooling devices also needs air intake and exhaust space so they can breathe and take cool air and push hot air out. It is important to clean intake and exhaust on regular basis for best perforamnce.
+
+
+
+
+Question 4: Explain why hardware compatibility matters when assembling a computer, and
+identify potential issues that could arise from incompatible components.
+
+
+Answer: Hardware compatability means ensuring that all the physical components os a computer can work together and sync properly.
+
+There are several imporatant reasons for hardware compatibility:
+
+1. All computer components must communicate and work together for proper functioning. It ensures that the computer operates correctly without hardware problems.
+2. System stability helps perevent unexpected shotdowns, system crashes, freezing, randon restarts and pop-ups.
+3. When components are compatible, they can work efficiently together.
+4. In case if we are using power supplies, connectors or components with unsuitable power requirements can cause overheating, hardware damage, electric problems and decrease in life span.
+5. Checking compatibility before purchasing components prevents unnecessary expenses, returns and replacements.
+
+
+Potential problems caused by incompatiable components:
+
+1. Computer may not start or stuck at the boot screen like Blue screen
+2. Hardware may operate below its expected performance, the issue can arise by incompetent cooling system.
+3. Incorrect electrical requirements can damage components like wrongly connected wires on motherboard.
+4. Frequent crashes, freezing and unexpected restarts, like BSOD(Blue Screen Of Death).
+
+
+For conclusion, if compatiblility of every component matches properly then the system and can run and execute tasks smoothly but if doesn't match then we caan have the above problems which in crease the company's costs and lead to wastage of time. 
+
+
+
+
+Question 5: Explain how you would choose an appropriately rated PSU for this build and describe
+the safety and connection checks you would carry out before powering it on.
+
+
+Answer: PSU Selection and Safety Checks
+
+PSU (Power Supply Unit) is also commonly known as an SMPS (Switched Mode Power Supply). It takes the AC power from the socket and converts it to regulated DC power which it then supplies to the various components of the computer as required.
+
+1. How to choose an appropriately rated PSU:
+
+There are several important factors to consider while choosing a PSU:
+
+1. Power requirement: firstly work out the total power draw of all the components in the PC (CPU, GPU, motherboard, RAM, HDD and SSD). Once you've established the total power requirement then go for a PSU with a bit of headroom in the wattage to allow for future upgrades and power spikes.
+
+2. Wattage: you must always pick a PSU with adequate wattage as per the system requirements. If the system in question requires around 415W then a 650W PSU would be a suitable choice to provide the extra headroom.
+
+3. Efficiency rating: Check the 80 PLUS rating (Bronze, Silver, Gold and Platinum). The higher the rating the less energy is being wasted in the power conversion process.
+
+4. **Connectors:** Ensure the PSU has all the necessary connectors (24 pin ATX for the motherboard, 4/8 pin EPS for the CPU, PCIe connectors for the graphics card and SATA power connectors for the storage).
+
+5. Compatibility: ensure the PSU will physically fit in the cabinet and is capable of powering all the components.
+
+
+
+2. Safety and connection checks before powering on:
+
+Before switching on the computer, we should perform the following safety and connection checks:
+
+1. Switch off the power. Make sure the PSU is switched off and disconnected from the socket before you get inside the cabinet.
+
+2. ESD protection: use an anti-static wrist strap or some other appropriate ESD precautions to prevent static damage to the components.
+
+3. Physical inspection: check all the cables, connectors and components for physical damage, loose connections, exposed wires and burn marks.
+
+4. Motherboard connection: make sure the 24 pin ATX power connector is securely connected to the motherboard.
+
+5. CPU Power Connection: Ensure the 4 pin or 8 pin CPU power connector is correctly connected to the motherboard.
+
+6. GPU connection: if your graphics card requires additional power then connect the appropriate PCIe or 12V-2x6 power connector.
+
+7. Storage connection: ensure that the SATA power cables are securely connected to the HDDs and SATA SSDs and that the NVMe SSDs are correctly seated in their slots.
+
+8. Cable management: get all the cables in a good position so they don't block the cooling fans or in any way interfere with the other components.
+
+9. Final inspection: before switching on make sure all the connections are secure, no screws are loose and no tools are left inside the cabinet and that there are no exposed or damaged wires.
+
+Conclusion:
+
+Choosing the right rated PSU is critical to the correct operation, safety and stability of a computer. You need to check the wattage, the efficiency, the connectors and the compatibility prior to buying. The right safety and connection checks will go a long way to preventing hardware damage, overheating and unexpected system failures.
+
+
+
+
+Question 6: Explain the checks you would perform to confirm the system passes POST
+successfully, and what you would do if it did not.
+
+
+Answer 6: POST (Power-On Self-Test) and Troubleshooting
+
+POST stands for Power-On Self-Test. It's a diagnostic that the BIOS/UEFI performs when the computer is switched on. It checks that the key hardware (CPU, RAM, motherboard, graphics card etc.) is all working before it will go on to load the OS.
+
+
+1. Checks to confirm that the system passes POST successfully:
+
+There are several important checks to confirm whether the system passes POST successfully:
+
+1. Power indicator first. Is the computer actually getting power? The power LED should be on and the cooling fans should be spinning.
+
+2. Display check: does the monitor show the manufacturers logo / BIOS/UEFI screen? That's the point at which the system has gone through its initial hardware checks.
+
+3. POST Beep Codes: listen for the beeps during startup. Some motherboards will use a series of beeps to indicate whether or not the hardware has passed POST and whether or not there's been a problem.
+
+4. Diagnostic LEDs: Check the motherboards diagnostic LEDs. These will tell you if there's an issue with the CPU, RAM, VGA (graphics card) or the BOOT devices.
+
+5. RAM detection: check that the RAM that's installed is correctly detected in the BIOS/UEFI.
+
+6. CPU detection: ensure the processor is detected and that its details are displayed in the BIOS/UEFI.
+
+7. Storage detection: confirm that the connected HDD/SSD is detected correctly in the BIOS/UEFI.
+
+8. BIOS/UEFI access: press the appropriate key (DEL or F2 for example) at startup to get into the BIOS/UEFI and check the hardware information that's installed.
+
+
+2. What would you do if the system fails POST?
+
+If the computer fails POST we need to identify the problem and carry out the appropriate troubleshooting.
+
+1. Check the power supply. Ensure the power cable is properly connected and that the PSU switch is on. Check that the PSU is providing adequate power.
+
+2. Check the RAM. Switch the machine off and unplug it, then check that the RAM is in properly. Reseat the RAM and test one stick at a time if you have more than one installed.
+
+3. Check the CPU: make sure it's properly seated and that the CPU power connector is firmly attached. Also check for any damage to the CPU socket or pins.
+
+4. Check the graphics card is correctly seated in the PCIe slot and that all of its additional power connectors are connected. Check the monitor cable and display input as well.
+
+5. Check the beep codes and diagnostic LEDs to establish what the error is and then troubleshoot the associated hardware.
+
+6. Check the connections: check all the motherboard power connectors, the storage cables and all the other internal connections to make sure they're all properly seated.
+
+7. Clear CMOS: if the problem is down to incorrect BIOS settings then clear the BIOS/UEFI settings according to the manufacturer's instructions.
+
+8. Test the components (if the problem persists) or use known good compatible components to isolate the faulty hardware.
+
+Conclusion:
+
+POST is a vital process which checks the essential hardware prior to the OS starting to load. We need to check power lights, display, beeps, diagnostic LEDs and hardware detection to ensure that the system passes POST. If the system fails POST then we need to go through the various components and isolate the problem.
